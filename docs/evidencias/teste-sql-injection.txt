@@ -1,0 +1,3 @@
+app.py (vulnerável): login legítimo=True | senha errada=False | entrada maliciosa=True
+app_seguro.py     : login legítimo=True | senha errada=False | entrada maliciosa=False
+OK: SQL Injection presente em app.py e mitigado em app_seguro.py
